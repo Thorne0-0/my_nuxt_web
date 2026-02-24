@@ -11,7 +11,7 @@
   <div>
     <div class="container">
     <h1>我的aaa</h1>
-    
+    <Button  label="Verify" />
     <div v-if="pending">加载中...</div>
     <div v-else-if="error">
       <p>错误: {{ error.message }}</p>
