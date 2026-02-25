@@ -1,6 +1,6 @@
 <script setup>
-const route = useRoute()
-const { data: post } = await useFetch(`/api/posts/${route.params.slug}`)
+const route = useRoute();
+const { data: post } = await useFetch(`/api/posts/${route.params.slug}`);
 </script>
 
 <template>

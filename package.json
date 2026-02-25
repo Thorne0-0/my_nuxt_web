@@ -24,6 +24,7 @@
     "@primeuix/themes": "^2.0.3",
     "@primevue/nuxt-module": "4.5.4",
     "@tailwindcss/vite": "^4.2.1",
+    "@vercel/analytics": "^1.6.1",
     "better-sqlite3": "^12.6.2",
     "dotenv": "^17.2.4",
     "drizzle-orm": "^0.45.1",
