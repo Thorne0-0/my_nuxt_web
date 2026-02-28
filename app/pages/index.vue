@@ -8,7 +8,7 @@ console.log("Pending:", pending);
 <template>
   <div>
     <div class="container">
-      <h1>我的aaa</h1>
+      <h1>我的 Nuxt 博客</h1>
       <div class="flex flex-col gap-12">
         <div class="flex gap-6 flex-wrap">
           <div
@@ -28,7 +28,7 @@ console.log("Pending:", pending);
           </div>
         </div>
       </div>
-       <div class="flex flex-col gap-12">
+      <div class="flex flex-col gap-12">
         <div class="flex gap-6 flex-wrap">
           <div
             class="rounded-border p-4 border border-transparent flex items-center justify-center bg-primary hover:bg-primary-emphasis text-primary-contrast font-medium flex-auto transition-colors"
@@ -47,7 +47,7 @@ console.log("Pending:", pending);
           </div>
         </div>
       </div>
-       <div class="flex flex-col gap-12">
+      <div class="flex flex-col gap-12">
         <div class="flex gap-6 flex-wrap">
           <div
             class="rounded-border p-4 border border-transparent flex items-center justify-center bg-primary hover:bg-primary-emphasis text-primary-contrast font-medium flex-auto transition-colors"
@@ -66,7 +66,7 @@ console.log("Pending:", pending);
           </div>
         </div>
       </div>
-       <div class="flex flex-col gap-12">
+      <div class="flex flex-col gap-12">
         <div class="flex gap-6 flex-wrap">
           <div
             class="rounded-border p-4 border border-transparent flex items-center justify-center bg-primary hover:bg-primary-emphasis text-primary-contrast font-medium flex-auto transition-colors"
@@ -85,7 +85,7 @@ console.log("Pending:", pending);
           </div>
         </div>
       </div>
-       <div class="flex flex-col gap-12">
+      <div class="flex flex-col gap-12">
         <div class="flex gap-6 flex-wrap">
           <div
             class="rounded-border p-4 border border-transparent flex items-center justify-center bg-primary hover:bg-primary-emphasis text-primary-contrast font-medium flex-auto transition-colors"
@@ -104,7 +104,7 @@ console.log("Pending:", pending);
           </div>
         </div>
       </div>
-       <div class="flex flex-col gap-12">
+      <div class="flex flex-col gap-12">
         <div class="flex gap-6 flex-wrap">
           <div
             class="rounded-border p-4 border border-transparent flex items-center justify-center bg-primary hover:bg-primary-emphasis text-primary-contrast font-medium flex-auto transition-colors"
